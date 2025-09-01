@@ -1,0 +1,20 @@
+{
+    "name": "wiwka/weather-app",
+    "description": "Simple API using weather app",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Wiwka\\WeatherApp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "wiwka2",
+            "email": "dimkaakadiem@gmail.com"
+        }
+    ],
+    "require-dev": {
+        "symfony/var-dumper": "^7.3"
+    }
+}
