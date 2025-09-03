@@ -65,3 +65,42 @@ button:hover {
     margin: 6px 0;
     font-size: 16px;
 }
+
+.history-title {
+    margin-top: 28px;
+    color: #2c3e50;
+}
+
+table.history {
+    margin-top: 10px;
+    width: 680px;
+    max-width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+table.history thead th {
+    text-align: left;
+    padding: 12px 14px;
+    background: #f7f9fb;
+    color: #2c3e50;
+    font-weight: 600;
+    border-bottom: 1px solid #e6edf3;
+}
+
+table.history tbody td {
+    padding: 12px 14px;
+    border-bottom: 1px solid #eef3f7;
+    vertical-align: middle;
+}
+
+table.history tbody tr:last-child td {
+    border-bottom: none;
+}
+
+table.history tbody tr:hover {
+    background: #fafcff;
+}
