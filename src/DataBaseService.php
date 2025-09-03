@@ -51,7 +51,7 @@ function writeToDataBase(PDO $pdo, $weather): void
                         VALUES (:city, :temp, :desc, :icon, :created_at)
                     ");
         $stmt->execute([
-            ":city" => $weather["city"],
+            ":city" => mb_ucfirst($weather["city"]),
             ":temp" => $weather["temp"],
             ":desc" => $weather["desc"],
             ":icon" => $weather["icon"],
